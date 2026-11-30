@@ -1,3 +1,5 @@
+![Publish Status](https://github.com/ether/ep_subscript_and_superscript/workflows/Node.js%20Package/badge.svg) ![Backend Tests Status](https://github.com/ether/ep_subscript_and_superscript/workflows/Backend%20tests/badge.svg)
+
 # Subscript and Superscript for Etherpad
 
 ![Demo](demo.gif)
